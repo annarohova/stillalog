@@ -1,0 +1,6 @@
+{
+  "name": "StillaLog",
+  "description": "Zero-friction local-first voice and text daily log to clinician-ready EN/SV A4 visit summary PWA for AuDHD, recovery, vitals, and medication tracking.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
